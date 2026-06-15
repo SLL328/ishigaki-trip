@@ -79,6 +79,21 @@
 .drawer-map{display:inline-block;padding:10px 22px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:50px;color:#fff;font-size:15px;text-decoration:none;cursor:pointer;transition:background .18s}
 .drawer-map:hover{background:rgba(255,255,255,.25)}
 .drawer-close{position:absolute;top:14px;right:18px;background:rgba(255,255,255,.12);border:none;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center}
+
+.info-section{max-width:680px;margin:0 auto 1.2rem;background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px 18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.info-section.gold{background:rgba(255,237,100,.1);border-color:rgba(251,191,36,.3)}
+.info-section.warn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.15)}
+.info-title{font-size:16px;font-weight:500;color:#fff;margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.info-title span{font-size:18px}
+.info-list{list-style:none;padding:0;margin:0}
+.info-list li{font-size:14px;color:rgba(255,255,255,.78);line-height:1.7;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.info-list li:last-child{border-bottom:none}
+.info-list li strong{color:#fff;font-weight:500}
+.step-flow{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.step-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:5px 11px;font-size:13px;color:#fff}
+.step-arrow{color:rgba(255,255,255,.45);font-size:14px}
+.perk-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+.perk-item{background:rgba(255,237,100,.1);border:1px solid rgba(251,191,36,.2);border-radius:10px;padding:8px 12px;font-size:13px;color:rgba(255,255,255,.85);display:flex;align-items:center;gap:6px}
 </style>
 
 <div class="tw" id="top">
@@ -96,13 +111,52 @@
 <div class="tab-content active" id="day1">
   <div class="day-header"><div class="day-label">Day 1 · June 19</div><div class="day-title">出發！從台中到基隆登船</div></div>
   <div class="timeline">
-    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">12:00</div></div><div class="gc transport"><div class="ctitle">包車從烏日出發</div><div class="tags"><span class="tag t-tip">途經北屯大華國術館接人</span></div><div class="cnote">出發前確認所有行李及證件</div></div></div>
-    <div class="tl-item"><div class="tl-dot"><div class="dot hl"></div><div class="tl-time">16:30</div></div><div class="gc hl-card"><div class="ctitle">⚓ 抵達基隆港　辦理登船</div><div class="tags"><span class="tag t-tip">訂房人代表報到</span></div><div class="cnote">預計 18:00–18:30 完成登船</div></div></div>
+    
+<div style="max-width:680px;margin:0 auto 1.4rem">
+
+  <!-- 行前注意事項 -->
+  <div class="info-section">
+    <div class="info-title"><span>📋</span>行前注意事項</div>
+    <ul class="info-list">
+      <li><strong>護照正本</strong>　有效期限須自出國日起算 6 個月以上</li>
+      <li><strong>船票</strong>　建議列印紙本或下載至手機相簿</li>
+      <li><strong>抵達時間</strong>　依船票指定報到時間抵達（開船前 3–4 小時）；如報到時間未印於船票，請於郵輪 APP 完成線上報到後自行查看</li>
+      <li><strong>行李寄託</strong>　抵碼頭後先至行李寄託處，出示船票並掛上行李條（需註明艙房號碼）。證件、貴重物品、藥品請隨身攜帶，切勿託運</li>
+    </ul>
+    <div style="margin-top:10px">
+      <div style="font-size:13px;color:rgba(255,255,255,.6);margin-bottom:6px">報到流程</div>
+      <div class="step-flow">
+        <div class="step-item">1 託運行李</div><div class="step-arrow">➔</div>
+        <div class="step-item">2 證件查驗 & 領房卡</div><div class="step-arrow">➔</div>
+        <div class="step-item">3 安全 & 海關查驗</div><div class="step-arrow">➔</div>
+        <div class="step-item">4 🎉 快樂登船</div>
+      </div>
+      <div style="font-size:13px;color:rgba(255,255,255,.55);margin-top:8px">＊報到依艙房等級開放：皇宮 → 露台 → 海景／內側</div>
+    </div>
+  </div>
+
+  <!-- 露台房禮遇 -->
+  <div class="info-section gold">
+    <div class="info-title"><span>✨</span>露台房尊榮禮遇</div>
+    <div class="perk-grid">
+      <div class="perk-item">🍹 迎賓飲料（每人1杯）</div>
+      <div class="perk-item">🧴 全套客艙備品</div>
+      <div class="perk-item">🎭 星座劇場專屬座席</div>
+      <div class="perk-item">🧳 優先行李處理</div>
+      <div class="perk-item">💆 水療療程 9折</div>
+      <div class="perk-item">🛍️ 紀念品商店 9折</div>
+    </div>
+    <div style="font-size:13px;color:rgba(255,255,255,.55);margin-top:8px">迎賓飲料憑露台房房卡，於任一酒吧或餐廳兌換</div>
+  </div>
+
+</div>
+<div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">12:00</div></div><div class="gc transport"><div class="ctitle">包車從烏日出發</div><div class="tags"><span class="tag t-tip">途經北屯大華國術館接人</span></div><div class="cnote">出發前確認所有行李及證件</div></div></div>
+    <div class="tl-item"><div class="tl-dot"><div class="dot hl"></div><div class="tl-time">16:30</div></div><div class="gc hl-card"><div class="ctitle">⚓ 抵達基隆港　辦理登船</div><div class="tags"><span class="tag t-tip">訂房人代表報到</span><span class="tag t-floor">東岸遊客中心 東02</span></div><div class="cnote">預計 18:00–18:30 完成登船　｜　房間：11506 · 11620 · 11622</div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">18:30</div></div><div class="gc meal"><div class="ctitle">🍽️ 晚餐　星夢餐廳</div><div class="tags"><span class="tag t-floor">第6層船尾</span><span class="tag t-free">免費</span><span class="tag t-tip">中式菜系</span></div></div></div>
     <div class="divider"><span>登船後自由活動</span></div>
-    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">餐後</div></div><div class="gc"><div class="ctitle">自由時間　多項任務</div><div class="tags"><span class="tag t-kid">小孩寄放：小小夢想家天地</span></div><div class="tags" style="margin-top:5px"><span class="tag t-floor">第13層船頭　每日免費2小時</span></div><div class="cnote" style="margin-top:9px">大人任務清單：<br>1. 前往服務台辦理網路租借<br>2. 預訂 Day2 晚餐「絲路花舞」（7點）<br>3. 逛免稅商店</div><div class="tags" style="margin-top:8px"><span class="tag t-floor">免稅商店：第7、8層船中</span></div></div></div>
+    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">餐後</div></div><div class="gc"><div class="ctitle">自由時間　多項任務</div><div class="tags"><span class="tag t-kid">小孩寄放：小小夢想家天地</span></div><div class="tags" style="margin-top:5px"><span class="tag t-floor">第13層船頭　每日免費2小時</span></div><div class="cnote" style="margin-top:9px">大人任務清單：<br>1. 前往服務台辦理網路租借<br>2. 預訂 Day2 晚餐「絲路花舞」（7點）<br>3. 逛免稅商店</div><div class="tags" style="margin-top:8px"><span class="tag t-floor">精品廊·星空廊 第8層 / 紀念品商店 第7層</span></div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">約20:00</div></div><div class="gc"><div class="ctitle">⚓ 起航　逃生安全演習</div><div class="cnote">全船必參加，請留意廣播通知</div></div></div>
-    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">21:00</div></div><div class="gc"><div class="ctitle">🎭 星座劇場　表演秀</div><div class="tags"><span class="tag t-floor">第7、8層船尾</span><span class="tag t-free">免費</span><span class="tag t-tip">約45分鐘</span></div></div></div>
+    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">21:00</div></div><div class="gc"><div class="ctitle">🎭 星座劇場　表演秀</div><div class="tags"><span class="tag t-floor">第7層船尾</span><span class="tag t-free">免費</span><span class="tag t-tip">約45分鐘</span></div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">22:00</div></div><div class="gc transport"><div class="ctitle">回房休息　準備明天下船</div></div></div>
   </div>
 </div>
@@ -135,12 +189,37 @@
 <div class="tab-content" id="day3">
   <div class="day-header"><div class="day-label">Day 3 · June 21</div><div class="day-title">賦歸，慢慢回家</div></div>
   <div class="timeline">
-    <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">8:00</div></div><div class="gc meal"><div class="ctitle">🥐 早餐　麗都自助餐</div><div class="tags"><span class="tag t-floor">第12層船尾</span><span class="tag t-free">免費</span></div></div></div>
+    <div style="max-width:680px;margin:0 auto 1.2rem">
+  <div class="info-section warn">
+    <div class="info-title"><span>📝</span>離船前一天提醒</div>
+    <ul class="info-list">
+      <li>服務人員會在房間放置離船通知，請詳閱</li>
+      <li>至 <strong>7樓接待處</strong> 結清消費帳單及郵輪服務費（小費）</li>
+      <li>建議於<strong>登岸前一夜或前3小時</strong>完成結帳</li>
+      <li><strong>結帳方式</strong>　現金（新台幣或外幣）或信用卡（MASTER / VISA，AE 不適用）</li>
+      <li>領回護照：依廣播通知時間至指定地點領取，代領需攜帶當事人房卡</li>
+    </ul>
+  </div>
+</div>
+<div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">8:00</div></div><div class="gc meal"><div class="ctitle">🥐 早餐　麗都自助餐</div><div class="tags"><span class="tag t-floor">第12層船尾</span><span class="tag t-free">免費</span></div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">上午</div></div><div class="gc tbd"><div class="ctitle tbd">自由時間（待補充）</div><div class="cnote">可考慮：泳池、SPA、甲板散步...</div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">11:30</div></div><div class="gc meal"><div class="ctitle">🍱 午餐　百味軒</div><div class="tags"><span class="tag t-floor">第6層船中</span><span class="tag t-free">免費</span><span class="tag t-tip">西式菜系</span></div></div></div>
-    <div class="tl-item"><div class="tl-dot"><div class="dot hl"></div><div class="tl-time">14:00</div></div><div class="gc hl-card"><div class="ctitle">🚢 下船　回基隆</div></div></div>
+    <div class="tl-item"><div class="tl-dot"><div class="dot hl"></div><div class="tl-time">14:00</div></div><div class="gc hl-card"><div class="ctitle">🚢 下船　回基隆</div><div class="tags"><span class="tag t-floor">東岸遊客中心 東02</span></div></div></div>
     <div class="tl-item"><div class="tl-dot"><div class="dot"></div><div class="tl-time">15:00</div></div><div class="gc transport"><div class="ctitle">🚐 包車回台中</div><div class="cnote">預計 18:00 抵達烏日</div></div></div>
   </div>
+<div style="max-width:680px;margin:0 auto 1.2rem;margin-top:12px">
+  <div class="info-section warn">
+    <div class="info-title"><span>🛂</span>入境台灣注意事項</div>
+    <ul class="info-list">
+      <li>離艙前請檢查<strong>保險箱、抽屜、衣櫃、床底</strong>，房卡隨身攜帶至下船</li>
+      <li>攜帶外幣超過 <strong>等值10,000美元</strong> 需向海關申報</li>
+      <li>酒類超過免稅量（1.5公升）需申報，超量將被沒入並處罰鍰</li>
+      <li><strong>嚴禁</strong>攜帶生鮮動植物（肉類、種子、蔬果）入境</li>
+      <li>電子菸及加熱式菸具不符合中華民國法規，請勿攜帶出入海關</li>
+    </ul>
+  </div>
+</div>
+
 </div>
 </div>
 
